@@ -34,7 +34,9 @@ I'm an undergraduate ICT student with an interest in software development, progr
 
 ## Projects
 
-comming soon.....
+1.Student Evaluation System
+2.QR Code Based Smart Attendence System
+3.Typing Speed Game
 
 ---
 
